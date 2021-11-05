@@ -10,8 +10,11 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
 
 Github Links: 
-https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04    
+
+https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04  
+  
 https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Pages/Index.cshtml
+
 https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Pages/Index.cshtml.cs
 
 Screenshots: 
