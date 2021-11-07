@@ -17,7 +17,7 @@ https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/Razor
 
 https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Pages/Index.cshtml.cs
 
-Screenshots: https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/CurrencyConverter%20Name%26Email%201.PNG
+Screenshots: ![](https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/CurrencyConverter%20Name%26Email%201.PNG)
 
 
 
