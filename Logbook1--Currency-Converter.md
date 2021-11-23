@@ -31,6 +31,8 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 **Screenshots:**
 ![](https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Converter%20from%20gbp%20to%20eur.PNG)
 
+![](https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Capture%202.PNG)
+
 
 
 ## Question 3 (2 markS)
