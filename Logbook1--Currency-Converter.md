@@ -27,21 +27,21 @@ Screenshots: ![](https://github.com/BNU-550/asp-razor-currencyconverter-Georgia0
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+**Note:** Problem to push from Visual Studio to github repository. 
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+**Screenshots:**
 
 ## Question 3 (2 markS)
 
 Explain the difference between client-side code and server-side code.
 
- In ASP.NET, server-side code uses the .NET framework and is written in languages like C# and VB.NET. Server-side processing is used to interact with permanent storage like databases or files. Server-side processing happens when a page is first requested and when the pages are posted back to the server. Once the page is posted back to the server the client must wait for the server to process the request and send the page back to the client.
+ **Answer:** In ASP.NET, server-side code uses the .NET framework and is written in languages like C# and VB.NET. Server-side processing is used to interact with permanent storage like databases or files. Server-side processing happens when a page is first requested and when the pages are posted back to the server. Once the page is posted back to the server the client must wait for the server to process the request and send the page back to the client.
 Client-side processing in an ASP.NET web application are programming languages like C# and VB.NET along with the .NET Framework. Client-side scripts are written in some type of scripting language like JavaScript and interact directly with the page’s HTML elements like text boxes, buttons, list-boxes, and tables. HTML and CSS  are also used in the client. 
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-Database applications are used to search, sort, filter and present information based upon web requests from users. Databases can also contain code to perform mathematical and statistical calculations on the data to support queries submitted from web browsers.
+**Answer:** Database applications are used to search, sort, filter and present information based upon web requests from users. Databases can also contain code to perform mathematical and statistical calculations on the data to support queries submitted from web browsers.
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
