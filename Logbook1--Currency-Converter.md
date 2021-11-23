@@ -1,5 +1,4 @@
-![](https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Converter%20from%20gbp%20to%20eur.PNG)# ASP.NET Web Applications
-Logbook 1 (Unit 2)
+
 
 
 ## Task 1 (4 marks)
@@ -30,6 +29,8 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 **Note:** Problem to push from Visual Studio to github repository. 
 
 **Screenshots:**
+![](https://github.com/BNU-550/asp-razor-currencyconverter-Georgia04/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Images/Converter%20from%20gbp%20to%20eur.PNG)
+
 
 
 ## Question 3 (2 markS)
