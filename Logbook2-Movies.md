@@ -94,6 +94,8 @@ Research the following concepts and explain in your own words what they are and 
 **Answer:** Database First allows you to reverse engineer a model from an existing database. The model is stored in an EDMX file  and can be viewed and edited in the Entity Framework Designer. 
 Model First allows you to create a new model using the Entity Framework Designer and then generate a database schema from the model. The model is stored in an EDMX file  and can be viewed and edited in the Entity Framework Designer.
 Code First allows you to define your model using C# or VB.Net classes. Additional configuration can optionally be performed using attributes on your classes and properties or by using a fluent API.
+Database first and model first has no real differences. Generated code are the same and you can combine this approaches. 
+When you using code first you can't alter model without recreation database and losing all data.
 
 
 ## Question 7 (2 mark): 
