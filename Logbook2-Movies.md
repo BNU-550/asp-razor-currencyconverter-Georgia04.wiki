@@ -19,6 +19,7 @@ Screenshot your code and working UI where appropriate
 **Note:** Problem with pushing from Visual Studio into github
 
 **Screenshots:**
+
 ![](https://github.com/BNU-550/asp-razor-movies-Georgia04/blob/main/wiki_images/LogBook%202%20Task%201PNG.PNG)
 ![](https://github.com/BNU-550/asp-razor-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%201A.PNG)
 ![](https://github.com/BNU-550/asp-razor-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%201B.PNG)
