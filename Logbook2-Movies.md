@@ -24,6 +24,7 @@ Screenshot your code and working UI where appropriate
 ![](https://github.com/BNU-550/asp-razor-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%201A.PNG)
 ![](https://github.com/BNU-550/asp-razor-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%201B.PNG)
 ![](https://github.com/BNU-550/asp-razor-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%201C.PNG)
+![](https://github.com/BNU-550/asp-razor-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%201D.PNG)
 
  
 ## Task 2 MVC Movies (8 Marks)
