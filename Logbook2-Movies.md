@@ -42,8 +42,21 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+**Note:** Problem with pushing from Visual Studio into github
+
+**Screenshots**
+
+( **The genres of each movie are appeared in the scrolling list but when I create a new, the genre of the movied is not desplayed on the final table**)
+
+![](https://github.com/BNU-550/asp-mvc-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%202.PNG)
+![](https://github.com/BNU-550/asp-mvc-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%202A.PNG)
+![](https://github.com/BNU-550/asp-mvc-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%202B.PNG)
+![](https://github.com/BNU-550/asp-mvc-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%202C.PNG)
+![](https://github.com/BNU-550/asp-mvc-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task%202E.PNG)
+![](https://github.com/BNU-550/asp-mvc-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task2D.PNG)
+![](https://github.com/BNU-550/asp-mvc-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task2F.PNG)
+![](https://github.com/BNU-550/asp-mvc-movies-Georgia04/blob/main/wiki_images/Logbook%202%20Task2G.PNG)
+
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
