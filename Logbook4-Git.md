@@ -9,6 +9,7 @@
 6. What is an Issue
 
 **Answer:**
+
 **1.** Git is a distributed Version Control System (VCS), which means it is a useful tool for easily tracking changes to your code, collaborating, and sharing. With Git you can track the changes you make to your project so you always have a record of what you’ve worked on and can easily revert back to an older version if need be. It also makes working with others easier—groups of people can work together on the same project and merge their changes into one final source.
 
 **2.** Committing and pushing are how you can add the changes you made on your local machine to the remote repository in GitHub.  You can make a commit when you have made changes to your project that you want to checkpoint. Once you have a commit  that you’re ready to add to your repository, you can use the push command to add those changes to your remote repository. Pull will get any changes from the remote repository and update your local copy.
