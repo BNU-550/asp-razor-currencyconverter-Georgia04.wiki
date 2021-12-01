@@ -125,4 +125,4 @@ When you using code first you can't alter model without recreation database and 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+**Answer:** We're using the Code First approach as we are writing the C# code containing the classes and its properties, then using the Entity Framework through scaffolding in Visual Studio to generate the database.
