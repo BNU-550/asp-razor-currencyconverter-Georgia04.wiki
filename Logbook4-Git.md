@@ -8,7 +8,13 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+**Answer:**
+**1.** Git is a distributed Version Control System (VCS), which means it is a useful tool for easily tracking changes to your code, collaborating, and sharing. With Git you can track the changes you make to your project so you always have a record of what you’ve worked on and can easily revert back to an older version if need be. It also makes working with others easier—groups of people can work together on the same project and merge their changes into one final source.
+**2.** Committing and pushing are how you can add the changes you made on your local machine to the remote repository in GitHub.  You can make a commit when you have made changes to your project that you want to checkpoint. Once you have a commit  that you’re ready to add to your repository, you can use the push command to add those changes to your remote repository. Pull will get any changes from the remote repository and update your local copy.
+**3.** You can clone a repository to create a local copy on your computer and then use Git to sync the two. This makes it easier to fix issues, add or remove files, and push larger commits. Cloning a repository also pulls down all the repository data that GitHub has at that point in time, including all versions of every file and folder for the project.
+**4.** Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository. You can create a new branch and this makes a new working copy of your repository for you to experiment with. Once you have made the new changes, you can  you can merge your changes into the default branch of your repository.
+**5.** Pull request is about to tell others about the changes you want to make and ask for their feedback. Once a pull request is opened, you can discuss and review the potential changes with collaborators and add more changes if need be. You can add specific people as reviewers of your pull request which shows you want their feedback on your changes. Once a pull request is ready to execute, it can be merged into the main branch.
+**6:** Issues are a way to track enhancements, tasks, or bugs for your work on GitHub. Issues are a great way to keep track of all the tasks you want to work on for your project and let others know what you plan to work on.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
