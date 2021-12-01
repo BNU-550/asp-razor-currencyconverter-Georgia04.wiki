@@ -53,4 +53,13 @@ b) Where should your business logic predominantly reside (Models, Views, or Cont
 c) Can you use C# code in your Views? (yes/no – and then explain)
 d) Explain the MVVM design pattern used by Razor Pages
 
-[INSERT ANSWERS HERE]
+**Answer:**
+
+**a)** The model is responsible for managing the data of the application. It receives user input from the controller. The view renders presentation of the model in a particular format. he controller responds to the user input and performs interactions on the data model objects. The controller receives the input, optionally validates it and then passes the input to the model.
+
+**b)** Business logic should predominantly reside in Models.
+
+**c)** You can use C# code in Views but code must be written with  @ symbol to mark it as appropriate code.
+
+**d)** MVVM has models to contain the business logic of the application and views for the front-end. MVVM has a view model insted of controller for better functionality and organization in the front end user interface.
+ 
