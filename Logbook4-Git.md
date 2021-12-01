@@ -29,12 +29,12 @@
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+**Answer:** Bootstrap is a giant collection of handy, reusable bits of code written in HTML, CSS, and JavaScript. It’s also a frontend development framework that enables developers and designers to quickly build fully responsive websites. It's a grid system is based on 12 columns that makes it flexible for a range of different layout sizes.
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+**Answer:** By developing a new user registration and login system from scratch within ASP.net it would be very time consuming.  Αlready exists  a system within Visual Studio that can do that process.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -44,7 +44,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+**Answer:** int?" displays the parameter data type is a nullable data type, meaning the value  "id" can be null.
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
