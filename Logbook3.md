@@ -20,7 +20,19 @@ Provide evidence for the following in the form of screenshots:
 -	Update Edit page/view
 -	Update Delete page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+**Note:** Problem with pushing form Visual Studio inti github.
+
+**Screenshots:**
+
+![](https://github.com/BNU-550/asp-mvc-contoso-Georgia04/blob/master/wiki_images/Students.Logbook%205%20.PNG)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-Georgia04/blob/master/wiki_images/Logbook%203%20Task2%20.PNG)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-Georgia04/blob/master/wiki_images/Logbook%203%2C%20Task%202%20delete.PNG)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-Georgia04/blob/master/wiki_images/Logbook%203%2C%20Task%202%20details.PNG)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-Georgia04/blob/master/wiki_images/Logbook%203%2C%20task%202%20%2C%20create.PNG)
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
