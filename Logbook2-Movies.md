@@ -80,6 +80,7 @@ Screenshot your code and working UI where appropriate
 **Note:** Problem with pushing from Visual Studio into github.
 
 **Screenshots:** 
+
 ![](https://github.com/BNU-550/asp-razor-contoso-Georgia04/blob/main/wiki_images/Logbook%202%2C%20Razor%20Contoso.PNG)
 
 ![](https://github.com/BNU-550/asp-razor-contoso-Georgia04/blob/main/wiki_images/Logbook%202%2C%20razor%20pages%20contoso.PNG)
