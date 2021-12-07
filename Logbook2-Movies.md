@@ -101,8 +101,15 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+**Note:** Problem with pushing from Visula Studio into github.
+
+**Screenshots:**
+
+![](https://github.com/BNU-550/asp-mvc-contoso-Georgia04/blob/master/wiki_images/Students.Logbook%205%20.PNG)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-Georgia04/blob/master/wiki_images/MVC%20CONTOSO.PNG)
+
+![](https://github.com/BNU-550/asp-mvc-contoso-Georgia04/blob/master/wiki_images/Logbook%202%2C%20MVC%20Contoso.PNG)
 
 ## Question 5 (1 mark)
 
